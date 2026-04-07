@@ -1,5 +1,4 @@
-# Java-Medical-Imaging-App
-Java-based Medical Imaging Application for viewing and managing radiology scans such as MRI and CT images with basic image processing tools.
+![Java Medical Imaging App](banner.png)
 # Java Medical Imaging Application
 
 A Java-based application designed to simulate a simple medical imaging system used in radiology departments. The application allows users to load and view medical scans such as MRI or CT images and demonstrates basic image viewing functionality.
