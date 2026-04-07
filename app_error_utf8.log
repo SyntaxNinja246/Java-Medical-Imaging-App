@@ -1,0 +1,219 @@
+﻿java : Cannot load OpenCV 
+native library: no 
+opencv_java in 
+java.library.path: 
+C:\Program Files\Java\jdk-1
+7\bin;C:\windows\Sun\Java\b
+in;C:\windows\system32;C:\w
+indows;C:\Program 
+Files\Common Files\Oracle\J
+ava\javapath;C:\windows\sys
+tem32;C:\windows;C:\windows
+\System32\Wbem;C:\windows\S
+ystem32\WindowsPowerShell\v
+1.0\;C:\windows\System32\Op
+enSSH\;C:\Program 
+Files\HP\HP One 
+Agent;C:\Program Files\Git\
+cmd;C:\ProgramData\chocolat
+ey\bin;C:\Program 
+Files\nodejs\;C:\Program Fi
+les\dotnet\;C:\Users\Aayat 
+Nizam\AppData\Local\Program
+s\Python\Python312\Scripts\
+;C:\Users\Aayat Nizam\AppDa
+ta\Local\Programs\Python\Py
+thon312\;C:\Users\Aayat Niz
+am\AppData\Local\Programs\P
+ython\Python314\Scripts\;C:
+\Users\Aayat Nizam\AppData\
+Local\Programs\Python\Pytho
+n314\;C:\Users\Aayat Nizam\
+AppData\Local\Microsoft\Win
+dowsApps;C:\Users\Aayat 
+Nizam\Desktop\Microsoft VS 
+Code\bin;C:\Users\Aayat Niz
+am\AppData\Local\Python\bin
+;C:\Users\Aayat Nizam\AppDa
+ta\Local\GitHubDesktop\bin;
+C:\Users\Aayat Nizam\Deskto
+p\Antigravity\bin;C:\Users\
+Aayat Nizam\AppData\Roaming
+\npm;C:\Users\Aayat Nizam\.
+dotnet\tools;C:\flutter\bin
+;C:\Users\Aayat Nizam\AppDa
+ta\Local\Programs\cursor\re
+sources\app\bin;c:\Users\Aa
+yat Nizam\.antigravity\exte
+nsions\vscjava.vscode-java-
+debug-0.58.5-universal\bund
+led\scripts\noConfigScripts
+;.
+At line:1 char:1
++ java -cp ".;lib/*" Main 
+2> app_error.log
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (Can  
+  not load Ope...ConfigS   
+ cripts;.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+Primary read failed, 
+trying with 
+DicomImageReadParam...
+DICOM Pixel Decoder 
+Critical Error: 
+java.lang.NullPointerExcept
+ion: Cannot invoke "org.dcm
+4che3.opencv.StreamSegment.
+getImageDescriptor()" 
+because "seg" is null
+	at org.dcm4che3.opencv.Nat
+iveImageReader.getNativeIma
+ge(NativeImageReader.java:2
+60)
+	at org.dcm4che3.opencv.Nat
+iveImageReader.read(NativeI
+mageReader.java:250)
+	at org.dcm4che3.imageio.pl
+ugins.dcm.DicomImageReader.
+read(DicomImageReader.java:
+458)
+	at gui.DicomViewer.<init>(
+DicomViewer.java:67)
+	at gui.RadiologistPanel.vi
+ewScan(RadiologistPanel.jav
+a:352)
+	at gui.RadiologistPanel.la
+mbda$new$3(RadiologistPanel
+.java:188)
+	at java.desktop/javax.swin
+g.AbstractButton.fireAction
+Performed(AbstractButton.ja
+va:1972)
+	at java.desktop/javax.swin
+g.AbstractButton$Handler.ac
+tionPerformed(AbstractButto
+n.java:2313)
+	at java.desktop/javax.swin
+g.DefaultButtonModel.fireAc
+tionPerformed(DefaultButton
+Model.java:405)
+	at java.desktop/javax.swin
+g.DefaultButtonModel.setPre
+ssed(DefaultButtonModel.jav
+a:262)
+	at java.desktop/javax.swin
+g.plaf.basic.BasicButtonLis
+tener.mouseReleased(BasicBu
+ttonListener.java:279)
+	at java.desktop/java.awt.C
+omponent.processMouseEvent(
+Component.java:6626)
+	at java.desktop/javax.swin
+g.JComponent.processMouseEv
+ent(JComponent.java:3389)
+	at java.desktop/java.awt.C
+omponent.processEvent(Compo
+nent.java:6391)
+	at java.desktop/java.awt.C
+ontainer.processEvent(Conta
+iner.java:2266)
+	at java.desktop/java.awt.C
+omponent.dispatchEventImpl(
+Component.java:5001)
+	at java.desktop/java.awt.C
+ontainer.dispatchEventImpl(
+Container.java:2324)
+	at java.desktop/java.awt.C
+omponent.dispatchEvent(Comp
+onent.java:4833)
+	at java.desktop/java.awt.L
+ightweightDispatcher.retarg
+etMouseEvent(Container.java
+:4948)
+	at java.desktop/java.awt.L
+ightweightDispatcher.proces
+sMouseEvent(Container.java:
+4575)
+	at java.desktop/java.awt.L
+ightweightDispatcher.dispat
+chEvent(Container.java:4516
+)
+	at java.desktop/java.awt.C
+ontainer.dispatchEventImpl(
+Container.java:2310)
+	at java.desktop/java.awt.W
+indow.dispatchEventImpl(Win
+dow.java:2780)
+	at java.desktop/java.awt.C
+omponent.dispatchEvent(Comp
+onent.java:4833)
+	at java.desktop/java.awt.E
+ventQueue.dispatchEventImpl
+(EventQueue.java:773)
+	at java.desktop/java.awt.E
+ventQueue$4.run(EventQueue.
+java:722)
+	at java.desktop/java.awt.E
+ventQueue$4.run(EventQueue.
+java:716)
+	at java.base/java.security
+.AccessController.doPrivile
+ged(AccessController.java:3
+99)
+	at java.base/java.security
+.ProtectionDomain$JavaSecur
+ityAccessImpl.doIntersectio
+nPrivilege(ProtectionDomain
+.java:86)
+	at java.base/java.security
+.ProtectionDomain$JavaSecur
+ityAccessImpl.doIntersectio
+nPrivilege(ProtectionDomain
+.java:97)
+	at java.desktop/java.awt.E
+ventQueue$5.run(EventQueue.
+java:746)
+	at java.desktop/java.awt.E
+ventQueue$5.run(EventQueue.
+java:744)
+	at java.base/java.security
+.AccessController.doPrivile
+ged(AccessController.java:3
+99)
+	at java.base/java.security
+.ProtectionDomain$JavaSecur
+ityAccessImpl.doIntersectio
+nPrivilege(ProtectionDomain
+.java:86)
+	at java.desktop/java.awt.E
+ventQueue.dispatchEvent(Eve
+ntQueue.java:743)
+	at java.desktop/java.awt.E
+ventDispatchThread.pumpOneE
+ventForFilters(EventDispatc
+hThread.java:203)
+	at java.desktop/java.awt.E
+ventDispatchThread.pumpEven
+tsForFilter(EventDispatchTh
+read.java:124)
+	at java.desktop/java.awt.E
+ventDispatchThread.pumpEven
+tsForHierarchy(EventDispatc
+hThread.java:113)
+	at java.desktop/java.awt.E
+ventDispatchThread.pumpEven
+ts(EventDispatchThread.java
+:109)
+	at java.desktop/java.awt.E
+ventDispatchThread.pumpEven
+ts(EventDispatchThread.java
+:101)
+	at java.desktop/java.awt.E
+ventDispatchThread.run(Even
+tDispatchThread.java:90)

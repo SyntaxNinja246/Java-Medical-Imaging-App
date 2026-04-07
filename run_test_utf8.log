@@ -1,0 +1,22 @@
+﻿java : Error: Could not 
+find or load main class .li
+brary.path=lib.windows-x86-
+64
+At line:1 char:1
++ java -cp ".;lib/*" --add-
+opens=java.desktop/javax.im
+ageio.stream=ALL- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (Err  
+  or: Could no....window   
+ s-x86-64:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+Caused by: java.lang.ClassN
+otFoundException: /library/
+path=lib/windows-x86-64
